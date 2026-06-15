@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">⚡</div>
+      <div>
+        <div class="logo-title">Slop Detector</div>
+        <div class="logo-sub">LinkedIn guard</div>
+      </div>
+    </div>
+    <div class="status-wrap">
+      <div class="status-dot" id="statusDot"></div>
+      <div class="status-label">active</div>
+    </div>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-card stat-danger">
+      <div class="stat-number" id="flaggedCount">0</div>
+      <div class="stat-label">flagged</div>
+    </div>
+    <div class="stat-card stat-neutral">
+      <div class="stat-number" id="scannedCount">0</div>
+      <div class="stat-label">scanned</div>
+    </div>
+    <div class="stat-card stat-neutral">
+      <div class="stat-number" id="cleanCount">0</div>
+      <div class="stat-label">clean</div>
+    </div>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  <div class="progress-label" id="progressLabel">no posts scanned yet</div>
+
+  <div class="divider"></div>
+
+  <div class="feed-header">
+    <span class="feed-title">Latest flags</span>
+    <span class="feed-count" id="feedCount"></span>
+  </div>
+
+  <div class="feed" id="flagFeed">
+    <div class="empty-state">
+      <div class="empty-icon">🔍</div>
+      <div class="empty-text">No slop detected yet</div>
+      <div class="empty-sub">Go scroll your LinkedIn feed</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <button id="clearBtn" class="clear-btn">Clear session</button>
+    <span class="version">v1.0</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

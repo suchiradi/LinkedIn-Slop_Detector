@@ -1,0 +1,238 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  background: #ffffff;
+  color: #1a1a1a;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 12px;
+  background: #0a66c2;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+}
+
+.logo-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.logo-sub {
+  font-size: 11px;
+  color: rgba(255,255,255,0.7);
+  margin-top: 1px;
+}
+
+.status-wrap {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  transition: background 0.3s ease;
+}
+
+.status-label {
+  font-size: 11px;
+  color: rgba(255,255,255,0.8);
+}
+
+/* ── Stat cards ── */
+.stat-row {
+  display: flex;
+  gap: 1px;
+  background: #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.stat-card {
+  flex: 1;
+  padding: 12px 8px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.stat-number {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stat-danger .stat-number { color: #e85d24; }
+.stat-neutral .stat-number { color: #1a1a1a; }
+
+.stat-label {
+  font-size: 10px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 3px;
+}
+
+/* ── Progress bar ── */
+.progress-wrap {
+  height: 3px;
+  background: #f0f0f0;
+  margin: 10px 16px 4px;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #e85d24, #f59e0b);
+  border-radius: 99px;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+.progress-label {
+  font-size: 10px;
+  color: #bbb;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* ── Divider ── */
+.divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 0 0 10px;
+}
+
+/* ── Feed ── */
+.feed-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px 6px;
+}
+
+.feed-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.feed-count {
+  font-size: 11px;
+  color: #ccc;
+}
+
+.feed {
+  max-height: 200px;
+  overflow-y: auto;
+  padding: 0 16px;
+}
+
+.feed::-webkit-scrollbar { width: 3px; }
+.feed::-webkit-scrollbar-track { background: transparent; }
+.feed::-webkit-scrollbar-thumb { background: #e0e0e0; border-radius: 99px; }
+
+.empty-state {
+  text-align: center;
+  padding: 20px 0 16px;
+}
+
+.empty-icon { font-size: 24px; margin-bottom: 6px; }
+.empty-text { font-size: 13px; color: #888; font-weight: 500; }
+.empty-sub { font-size: 11px; color: #bbb; margin-top: 3px; }
+
+.flag-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #f7f7f7;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.flag-item:last-child { border-bottom: none; }
+
+.flag-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e85d24;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.flag-text {
+  font-size: 12px;
+  color: #444;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.flag-score {
+  font-size: 11px;
+  font-weight: 600;
+  color: #e85d24;
+  background: #fff5f0;
+  padding: 2px 6px;
+  border-radius: 99px;
+  flex-shrink: 0;
+}
+
+/* ── Footer ── */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px 12px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: 8px;
+}
+
+.clear-btn {
+  font-size: 12px;
+  color: #888;
+  background: none;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.clear-btn:hover {
+  background: #fff0ec;
+  border-color: #e85d24;
+  color: #e85d24;
+}
+
+.version { font-size: 11px; color: #ddd; }
