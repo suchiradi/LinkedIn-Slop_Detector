@@ -1,4 +1,4 @@
-# LinkedIn Slop Detector 🔍
+# LinkedIn Slop Detector 
 
 A Chrome extension that flags engagement bait internship/job posts on LinkedIn posts that ask you to follow, comment, or DM before sharing a "link" that often turns out to be a scam or referral trap.
 
